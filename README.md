@@ -44,6 +44,7 @@ A curated list of awesome resources for the 8-bit MSX computer.
 
 * [nMSXTiles](http://pentacour.com/nmsxtiles/) - Screen, tiles and sprites editor for MSX screen 2.
 * [TinySprite](http://msx.jannone.org/tinysprite/tinysprite.html) - Online sprite editor.
+* [ImgaViewer](https://github.com/mbruines/imgaviewer) -  Windows image viewer and converter for classic MSX, V9990, Amiga, and C64 formats.
 
 ## Operating Systems
 
